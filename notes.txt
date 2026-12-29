@@ -1,1 +1,1 @@
-Issues one copy from the catalogue
+Issues one copy from the catalogue, error if none left
