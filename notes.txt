@@ -1,1 +1,1 @@
-Issues one copy
+Issue a single copy, error if none left
